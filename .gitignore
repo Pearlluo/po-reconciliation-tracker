@@ -1,0 +1,11 @@
+# never present in this sanitised copy, but keep the guardrails anyway
+.ocrkey
+.statesas
+.swatoken
+all_jobs.json
+quotes.json
+quote_data.json
+*.parquet
+site/
+*.html
+__pycache__/
